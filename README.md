@@ -113,10 +113,6 @@ In English, Portuguese, Spanish, French, German, Hindi and Chinese.
 
 ---
 
-<p align="center">
-  ☕ <a href="https://buymeacoffee.com/alexandreafz">Apoie o projeto · Buy me a coffee</a>
-</p>
-
 <sub>Este repositório guarda o site do app (GitHub Pages), não o código. A política de
 privacidade fica em `privacy/`: para editar, mude `fonte/<idioma>.md` e rode
 `python3 gerar.py`. · This repository holds the app's website (GitHub Pages), not its
